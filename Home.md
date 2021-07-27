@@ -4,4 +4,34 @@ The data science team is working on developing a set of tools for working with C
 
 This code base is for the R package to work with Census data.
 
+# Project Management Notes
+
+Project Goals (need to establish)
+
+The end users
+Stakeholders – Get buy-in
+
+The timeline
+
+Project team
+Bandwidth
+Team roles
+Who do we need to involve right now?
+
+User survey
+
+Short term goals
+
+Pitfalls, what could make this a failure/ what can we do to stop that?
+
+Do we want coordinate with other MPOs/agencies on building? Research on what has already been built.
+
+Creating a package
+A shiny app
+Can we re-use parts of hh travel survey?
+
+GitHub, how to communicate, where to put files, should we make a Team on Teams?
+How frequently do we want to meet?
+
+
 
