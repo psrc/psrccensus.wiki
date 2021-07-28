@@ -34,4 +34,6 @@ GitHub, how to communicate, where to put files, should we make a Team on Teams?
 How frequently do we want to meet?
 
 
+#[How this package was created](https://cyyllam.github.io/mycensus/create-r-packages.html)
+
 
