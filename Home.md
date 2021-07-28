@@ -4,6 +4,6 @@ Welcome to the psrccensus wiki!
 
 
 
-#[How this package was created](https://cyyllam.github.io/mycensus/create-r-packages.html)
+[How this package was created](https://cyyllam.github.io/mycensus/create-r-packages.html)
 
 
