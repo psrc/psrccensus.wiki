@@ -14,4 +14,4 @@ write.table(county.big.tbl, "clipboard", sep="\t", row.names=FALSE)
 | "53033" | "King County" | "Washington" | "B03002_005" | 13321      | 1990  | "Estimate!!Total:!!Not Hispanic or Latino:!!American Indian and Alaska Native alone" | "HISPANIC OR LATINO ORIGIN BY RACE" | "County"           | "acs1"     | 2019   |
 | "53033" | "King County" | "Washington" | "B03002_006" | 424590     | 7085  | "Estimate!!Total:!!Not Hispanic or Latino:!!Asian alone"                             | "HISPANIC OR LATINO ORIGIN BY RACE" | "County"           | "acs1"     | 2019   |
 
-
+What I think we should do is pivot the table so the first column is: Geography (name), the remaining column names are the labels (eventually we will parse them cleaner), 
