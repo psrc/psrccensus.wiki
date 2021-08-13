@@ -14,4 +14,11 @@ write.table(county.big.tbl, "clipboard", sep="\t", row.names=FALSE)
 | "53033" | "King County" | "Washington" | "B03002_005" | 13321      | 1990  | "Estimate!!Total:!!Not Hispanic or Latino:!!American Indian and Alaska Native alone" | "HISPANIC OR LATINO ORIGIN BY RACE" | "County"           | "acs1"     | 2019   |
 | "53033" | "King County" | "Washington" | "B03002_006" | 424590     | 7085  | "Estimate!!Total:!!Not Hispanic or Latino:!!Asian alone"                             | "HISPANIC OR LATINO ORIGIN BY RACE" | "County"           | "acs1"     | 2019   |
 
-What I think we should do is pivot the table so the first column is: Geography (name), the remaining column names are the labels (eventually we will parse them cleaner), 
+What I think we should do is make tables that are really similar to our travel survey explorer. The user should be able to select whether they want shares, totals, share with margin of error, or total with margin of error. The function should download the data into xlsx in a similar way to the data explorer, and name the file by the year, the concept, and the geography scale.  So one sheet of the data would look like this (taking an example from the data explorer).
+
+| Sample county | African American | African American_MOE | Asian | Asian_MOE | Child | Child_MOE | Hispanic | Hispanic_MOE | Missing | Missing_MOE | Other | Other_MOE | White Only | White Only_MOE | Result Type      |
+|---------------|------------------|----------------------|-------|-----------|-------|-----------|----------|--------------|---------|-------------|-------|-----------|------------|----------------|------------------|
+| King          | 3.9%             | +/-1.2%              | 10.7% | +/-1.2%   | 21.7% | +/-1.2%   | 3.9%     | +/-1.2%      | 15.9%   | +/-1.2%     | 5.7%  | +/-1.2%   | 38.2%      | +/-1.2%        | Regional results |
+| Kitsap        | 2%               | +/-5.7%              | 2.1%  | +/-5.7%   | 21.7% | +/-5.7%   | 2.6%     | +/-5.7%      | 2.4%    | +/-5.7%     | 4.5%  | +/-5.7%   | 64.5%      | +/-5.7%        | Regional results |
+| Pierce        | 8%               | +/-3.4%              | 3%    | +/-3.4%   | 23.1% | +/-3.4%   | 4.5%     | +/-3.4%      | 2.8%    | +/-3.4%     | 9%    | +/-3.4%   | 49.6%      | +/-3.4%        | Regional results |
+| Snohomish     | 1.2%             | +/-4%                | 8.1%  | +/-4%     | 23.3% | +/-4%     | 4.9%     | +/-4%        | 13.9%   | +/-4%       | 4.3%  | +/-4%     | 44.3%      | +/-4%          | Regional results |
