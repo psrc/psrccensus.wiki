@@ -25,7 +25,7 @@ To do so:
 * Iterate on your documentation and code changes until everything is working as expected.
 * Close your example project. Restart R.
 
-3. **Install the package locally. ** install.packages(path_to_file, repos= NULL, type="source") Restart R.
+3. Build the package locally. devtools::build() **Install the package locally. ** install.packages(path_to_file, repos= NULL, type="source") Restart R.
 * Return to your test project. Rerun only the examples.
 
 4.Do local checks and tests.
