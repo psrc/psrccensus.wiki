@@ -1,6 +1,6 @@
 Suppose you want to fix a bug or add a new feature to your package.
 
-1.** Prepare** for making the change. 
+1. ** Prepare** for making the change. 
 
 * Clone the current code from Github.
 * Install the current commit from Github.
@@ -10,7 +10,7 @@ Suppose you want to fix a bug or add a new feature to your package.
 * `Branch the code` from main commit to ensure that the main branch always works.
 
 
-2.** Test the changes locally** before you commit.
+2. **Test the changes locally** before you commit.
 
 Generally, you will be wanting to make a small change to existing code and you want to isolate it to that change before you check anything in.
 
