@@ -34,7 +34,9 @@ To do so:
 
 Work through any problems that arise when you document and check the package.
 
-5. Distribute your package on Github on a branch by running: devtools::install_github('url')
+If you have a github pages site associated with your package, 
+* run pkgdown::build_site_github_pages()
+5. Push your code to Github. Ensure that any associated documentation website updates correctly.
 
 6. Have a co-worker test the package which is now on a branch before merging the branch to main. Give the co-worker a pull request from the branch to the main branch.
 devtools::install_github("url/with_Branch_name")
