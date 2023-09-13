@@ -1,6 +1,6 @@
 Suppose you want to fix a bug or add a new feature to your package.
 
-1.Prepare for making the change. 
+1.** Prepare** for making the change. 
 
 * Clone the current code from Github.
 * Install the current commit from Github.
@@ -10,7 +10,7 @@ Suppose you want to fix a bug or add a new feature to your package.
 * `Branch the code` from main commit to ensure that the main branch always works.
 
 
-2.Test the changes locally before you commit.
+2.** Test the changes locally** before you commit.
 
 Generally, you will be wanting to make a small change to existing code and you want to isolate it to that change before you check anything in.
 
@@ -25,10 +25,10 @@ To do so:
 * Iterate on your documentation and code changes until everything is working as expected.
 * Close your example project. Restart R.
 
-3. Install the package locally. install.packages(path_to_file, repos= NULL, type="source") Restart R.
+3. **Install the package locally. ** install.packages(path_to_file, repos= NULL, type="source") Restart R.
 * Return to your test project. Rerun only the examples.
 
-4.Do local checks.
+4.Do local checks and tests.
 * devtools()::document()
 * devtools()::check()
 
@@ -36,9 +36,9 @@ Work through any problems that arise when you document and check the package.
 
 If you have a github pages site associated with your package, 
 * run pkgdown::build_site_github_pages()
-5. Push your code to Github. Ensure that any associated documentation website updates correctly.
+5. **Push your code to Github.** Ensure that any associated documentation website updates correctly.
 
-6. Have a co-worker test the package which is now on a branch before merging the branch to main. Give the co-worker a pull request from the branch to the main branch.
+6. **Have a co-worker test **the package which is now on a branch before merging the branch to main. Give the co-worker a pull request from the branch to the main branch.
 devtools::install_github("url/with_Branch_name")
 The co-worker should run a test of an affected area of the code using the updated library. Ideally they'd make up their own test but that's kind of heavyweight, so you could just have them run your test on their machine. If problems are found, trouble shoot them. If everything is okay, the co-worker should merge the pull request into the main branch.
 
