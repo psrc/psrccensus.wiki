@@ -20,6 +20,7 @@ To do so:
 * Make a new R file or new R markdown file. Read in your library.
 * Next copy the parts of the code related to your updates. Begin making changes.
 * Test the change against examples to ensure that the results are as expected.
+* _If you add any libraries, remember to add them to the DESCRIPTION FILE._
 * Add any necessary examples or tests in the test frame work.The examples are added in the @examples roxygen at the top of the function definitions.
 * Test are added by adding them to the tests directory using testthat or other similar libraries.
 * Iterate on your documentation and code changes until everything is working as expected.
