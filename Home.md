@@ -10,4 +10,6 @@ Welcome to the psrccensus wiki!
 
 [**psrccensus** package documentation](https://psrc.github.io/psrccensus/) is created using [**pkgdown**](https://pkgdown.r-lib.org/articles/pkgdown.html) through [Github pages](https://docs.github.com/en/pages); website updates are triggered automatically when changes are pushed to the repository. 
 
+[[psrccensus-specific maintenance items]]
+
 [[Notes on Table Formatting Ideas]]
